@@ -1,0 +1,3 @@
+## 2024-05-15 - Ambiguous Links and Motion Sickness in Decorative Animations
+**Learning:** Repetitive links like "View Project" become confusing noise for screen reader users when navigating quickly by links alone. Additionally, continuous global decorative animations (like snowfall) can trigger vestibular disorders for some users, which makes the interface less inclusive if we force them to see it.
+**Action:** Always add an `aria-label` with item-specific context to ambiguous links (e.g., `aria-label={"View project: " + project.title}`). Also, ensure purely decorative continuous animations are hidden from screen readers using `aria-hidden="true"` and respect system animation preferences with utilities like `motion-reduce:hidden`.

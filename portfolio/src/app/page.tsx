@@ -34,7 +34,7 @@ const HomePage = () => {
     <main className="bg-winter-white text-winter-dark min-h-screen font-sans">
       <div className="relative w-full h-screen overflow-hidden bg-gradient-to-b from-winter-blue to-winter-white">
         {/* Snowfall Animation */}
-        <div className="absolute top-0 left-0 w-full h-full pointer-events-none">
+        <div className="absolute top-0 left-0 w-full h-full pointer-events-none motion-reduce:hidden" aria-hidden="true">
           {snowflakes.map((style, i) => (
             <div
               key={i}

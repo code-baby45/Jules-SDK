@@ -21,7 +21,11 @@ const Projects = () => {
             />
             <h3 className="text-2xl font-serif mb-2">{project.title}</h3>
             <p className="mb-4">{project.description}</p>
-            <a href={project.url} className="text-winter-blue hover:underline">
+            <a
+              href={project.url}
+              className="text-winter-blue hover:underline focus-visible:ring-2 focus-visible:ring-winter-dark focus-visible:outline-none rounded"
+              aria-label={`View project: ${project.title}`}
+            >
               View Project
             </a>
           </div>
